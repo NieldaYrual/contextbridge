@@ -12,7 +12,7 @@
   "devDependencies": {
     "bestzip": "^2.2.3",
     "rimraf": "^5.0.10",
-    "terser": "^5.46.2"
+    "terser": "^5.51.3"
   },
   "author": "ContextBridge",
   "license": "MIT"
